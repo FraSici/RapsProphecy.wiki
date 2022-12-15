@@ -1,0 +1,101 @@
+11/10/2022
+Here we go, let's start this devlog. I guess it's been a long time coming and rather late on top of that.
+Why making a devlog? I had a kind of serendipitous moment at work. It's been the end of an intense period during which I joined a task force
+to try and fulfill a tight requirement in time for a deadline (do you really want the details? It's bo-oring). In this task force, a colleague from
+the R&D department worked with us. I already knew her during back when I was doing my internship and I enjoyed having her on my side to solve these issues.
+By the time she finished her mission period, she had to file a report summarising the activities she performed; she was kind of hesitant because according
+to her, the bulk of the activity consisted in "listening to the other engineers discuss of possible solution and throw a phrase in there once or twice".
+Notwithstanding the fact that it's not true, she concretely helped us with some tools developed in her department, I explained that even simply the act
+of expressing a fresh point of view and asking questions, no matter if naive or not, still helps reasoning and making the gears in my head turn.
+
+It is kind of true though that many times the "discussion" involved me talking to myself out loud and listening to the answers as an echo. I then thought
+"why not do the same when I work on my game?", sadly I do not have anyone whom I can talk to when it comes to game development (except for all the people
+and cats on the internet). Putting thoughts to words also helps expressing concretely about the issue your are facing, visualise it. Asking the right
+questions is already a hint towards the solution!
+
+What is the problem I am facing now: UI. I hate UI. But good UI is amazing. It all boils down to a bunch of menus, but sometimes developers manage to 
+properly disguised them as if they are a continuity of the game itself and not just a dull list of elements with anonymous beeping sounds. Imagine a 
+FPS game where accessing the menu is represented by the character looking at its high-tech, holographic wrist watch (or a pocket watch for a more 
+steampunk vibe). Dead Space has been praised for camouflaging its HUDs and UIs for how they are rooted in the environment itself. On the other
+side of the spectrum there's plenty of examples, the first that came to mind is the whole lot of menus in Final Fantasy VIII. navigating through them 
+always felt like a great hassle, even though I loved the game. Still, how much effort should one put in something that should be considered "ancillary"?
+In my humble opinion, it depends on 1) how much resources do you have to invest in this, obviously, and 2) how much time will player spend in these 
+menus? Are they an integral part of the game experience? Just a window to tweak the settings? Is there an inventory displaying all the cool stuff that
+the players found? And how exactly will the players would interact with this stuff? 
+I try as most as I can to abide by the rule "if it is worth doing it, it is worth doing it well", and since I am working alone and creating everything
+from scratches, my resources are infinite! (or Zero! Let's look at the bright side though), I want to try and make something pleasant.
+
+The features I would like to have are:
+	- It does not have to break the immersion in the game,
+	- It is mostly used to store notes, like a diary of the adventurer,
+	- So far, I am even questioning having items, don't see the purpose,
+	- Same idea for the skill trees, the evolution is handled by implicit parameters, the player does not need to know them,
+	- Perhaps a main page resuming the situation (to be confirmed)
+	
+	Let's take every point one by one: I do not want a simple scroll down, rectangular menu. It looks really bland. The overall feel of the game should 
+	reflect the awe of wandering on an unknown land and at the same time escaping from shadows from the past. It feels to me that pausing the game to stare
+	at a wall of text will break the spell. First idea that popped-up: The character opens their diary. It does not break the wheel, but I think it goes
+	in the right direction: Despite the latest turn of events in the adventurer's life, they are still a scholar and an explorer in the first place. 
+	It goes without saying, then, that a notebook in the bag is a must, in order to record the new phenomena they will witness on their path.
+	
+	I have already seen this kind of exploit, camouflaged as grimoires, scrolls, maps and whatnot and I liked how they delivered, the important thing though
+	is the transition between game time and UI time.
+	
+	29/11/22
+	Where have we been? The barebones of the UI are now in place. B-A-R-E but still working. After a small stint playing around with a large boss prototype,
+	I decided to check if the cutscenes I had in mind have a nice visual effect, like the one I have in my head. Coming from drawing comic books, I wanted an
+	outlet in which I could just be free to draw without constraints related to game design. The idea is a simple slide show, a series of hand-drawn panels,
+	some music in the background, some element of the image slowly moving to give a bit of a dynamism. The draft cutscene does its dirty job. The issue(s) arrived
+	when I wanted to inject it in the demo: A typical sequence would be
+	
+	1- The player approaches a trigger zone (before a boss fight)
+	2- The trigger starts the cutscene (created with Timeline)
+	3- The game is paused
+	4- The cutscene runs to its end
+	5- The game resumes
+	
+	It was funny then, seeing how, once the cutscene ended, my player was already on the brink of death, the boss pounding on him for a good full minute!
+	The discussion in my head about how to fix this issue led to two possible alternatives:
+		1 - I find a way to pause the game without pausing the cutscene
+		2 - I create a dedicated scene for cutscene(s), load it and jump back in the previous scene
+		
+	At first, I thought option 2 more viable, load the scene and get back there. However, something told me I was missing something... Yup, how do i get 
+	back to where I was when I first loaded the cutscene? That is, how the hell do I save my game?
+	Saving the game is indoubtedly something I always had in my mind but never really faced. What is the best way to save my game?
+	Should it be automatic? Then I should be careful about pacing the autosaves and especially avoid soft blocks here and there, don't want my players 
+	stuck in the island (I mean, I do, but still able to roam free within the boundaries of the island!).
+	Simpler still would just be let the player save whenever he pleases. There would be the problem of save spamming then: Maybe they would reload ad infinitum 
+	in order to get some optimal outcome. In truth I do not fear this that much, I do not foresee that many situations requiring luck or anything as such.
+	The underlying question however is how to technically implement the saving system.
+	What are the information to retain?
+	
+	Scene: The current and previous one.
+	
+	Player: I would need its position, inventory (at least the notes, perhaps nothing else will be required, health potions?), aspect of choice, EXP (intended as progression with the 
+	aspect currently equipped); do I need to store its health? How do I want the player to recover health?
+
+	Enemies: I don't mind a respawn of enemies, but maybe I need at least to get rid of the ones killed in the current zone occupied by the player. Bosses if killed have to remain dead, clearly. Also, since they may spawn randomly, the dead/incapacitated ones should be taken out of the list of available invasions.
+	
+	Items: Notes, health packs.. Do I want anything else? I got kind of tired of all of the useless items in videogames. Funny idea/parody: Let the player find a mortar/crafting kit, with a description like "I do not even know what to do with this" à la Bloodborne shields!
+	
+	Decisions: This might be tricky. I'd love to give the chance to players to spare the bosses and also be mindful of how they interact with the wildlife. I was considering using a scoring system to measure the outcomes based on how much stuff do you kill and also a separate counter to establish the 
+	reactions of the flora/fauna. A cool trick would be to create separate scoring systems, one for each group of animals/plants/others. Each group element will take a decision by looking at the score in its group.
+	If the score is high, a defensive response will ensue. If low, a natural behavior (still potentially negative if aggressive by nature). The score will then be compounded into one to have an overall kill count. Hey that is nice!
+
+	Another thing I want to investigate is how to take a snapshot of the scene and use it as icon for the save data, so cool!	
+	
+	06/12/2022
+	Ok I also managed to make the enemy pick from a set of weapons so that it can change attack randomly (I guess I could even make so that it follows a random sequence, might be interesting).
+	There is no way around it, gotta make the save system. Looking at a tutorial online I saw that an interesting method to do so is using the "observer approach": Simply put, there is an obserber that sits in the background while the game runs; as soon as something that it should be aware of occurs, it takes note.
+	Easy! I could just create a static element always present that will look at some data and upon calling a Save method, it would store such data and convert it into a file to be saved. Then, if I want to load, I would call a Load method so that the saved data will be retrieved and plugged in the game and replace the default
+	data. The tutorial I mentioned relied elegantly on ScriptableObjects, teeny tiny things based on a C# script that persist in the game, similarly to a static object. You can then program them however you want and each acts as a blue print for an actual in-game object.
+	For instance, I could say that the player's health is based on a float value; now, this float value could be stored in a ScriptableObject, let's call it "PlayerHealth". PlayerHealth in its turn is based on the ScriptableObject class "Float"; this class stores a default float value and a "stored" value: At the beginning of the session, the game will look at the stored value first, if it has been updated (i.e. I saved a former value in it), it will update the health of the player with the updated value, otherwise it will just set it to default. Very strong stuff!
+	The ability to code whatever you feel like in the ScriptableObject class allows lot of flexibility, but for my current situation, a simple system of default and updated values should suffice.
+	The issue I am faced with, is one of inexperience, let's backtrack a bit. Sometime ago, I managed to build a demo of my game, very ugly but with almost everything I wanted. I proceeded to show it to a friend who happens to be master student in game development and well, he said that indeed it was working, but on pretty unstable bases. In a less edulcorated traduction, it was built like ass. The code overall looked like a Frankenstein-ish product made of heterogeneous parts glued together to give the apperance of unity but really lacking an organic construction. If I would have stayed the course, I would have quite a few problems of modularity, corrections of past mistakes would have been tough as everything was weirdly interconnected. Unmitigated mess in short (but it worked!).
+	After recollecting the crashed fragments of my pride, I trashed the demo and restarted from scratch. In truth the guy was kind and sweet when explaining me the issues, the drama helps my motivation. 
+	A problem still persisted though: I have no experience. I do not know how to layout a solid foundation scripting-wise. I really wanted to do everything on my own, the idea of programming a videogame came from a wish to put to test my newly acquired programming skills.
+	But after all, one can only learn so much as a self-taught. This led to the compromise that yes, I will do MOST of the game on my own, but at least I will base it on a solid foundation. After a short search through the Unity asset store, I've found what I was looking for: MoreMountain's Top-Down Engine. The asset consisted of a bundle of content reproducing, as the name suggests, an "engine" for top down 2D and 3D games. It is nothing short of wonderful: Meticolously scripted, with many (maaany) features already built in and ready to use, but barebones enough to allow me to play around with my scripts. Caught two birds with one stone, since not only I have the solid base I was looking for, but also let me give a peek behind the curtains and see how a game's scripts are properly written (as far as my understanding and mastery of scripting goes at least, but they look pretty darn proper to me!).
+	Considering that I built back all the demo in less than one year, after learning the ropes of the Engine, I am satisfied. 
+	
+	Back to now: The problem is that in order to not diverge too much from the programming philosophy of the asset, I want to find the right way to seamlessly extend the existing classes of the Top-Down Engine while fulfilling my needs. A practical example: The first thing I want to try is to store the position of the player from the last save. I could have stored a simple transform, but a checkpoints system already exists in the Engine, so why not make use of it? This however results in investigating the structure of the scripts, see what is called where and thus where to act the modification.
+	It truly is interesting and I enjoy it, but it is relatively time-consuming for a noob like me!
