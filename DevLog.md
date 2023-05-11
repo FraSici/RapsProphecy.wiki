@@ -260,3 +260,7 @@ In one day I managed to solve what I foresaw of 1 week of work on the project, s
 Still! I am thinking in terms of delivery, I cannot focus (so much) on polishness right now, as long as it works and it is not hideous it is fine!
 
 I am a week ahead of schedule, let's try to keep this pace.
+
+11/05/2023
+
+I am still riding on the momentum, but now comes the tricky part. The next things in the To Do list are the powered-up character and the large boss. I already had drafts of how I want the first power-up to be, however I am not satisfied with the 
