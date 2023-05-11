@@ -263,4 +263,4 @@ I am a week ahead of schedule, let's try to keep this pace.
 
 11/05/2023
 
-I am still riding on the momentum, but now comes the tricky part. The next things in the To Do list are the powered-up character and the large boss. I already had drafts of how I want the first power-up to be, however I am not satisfied with the 
+I am still riding on the momentum, but now comes the tricky part. The next things in the To Do list are the powered-up character and the large boss. I already had drafts of how I want the first power-up to be, however I am not satisfied with the design of the first big boss. These 
