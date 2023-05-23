@@ -272,3 +272,19 @@ The hook of the story is that our main character is able to harness the elementa
 
 All of this to say that, the aspect of the large elemental has to be intertwined with the powered up character. When I look at it, I feel that something is missing on its side and by consequence the base for the new character feels unsupported. At first I thought I could simply work on the power up first and the boss later, which would still be feasible and probably would even be easier... But I feel that the link between the two would not be as solid.
 I decided to merge the design of the two: Once I figured out how I want them to look and to function, I can go back to the decoupling and can give the priority of one over the other, since I know what i'll do with both.
+
+23/05/2023
+
+Creative process requires time. The rough idea for the Thanat area, the boss and the altered player are almost matured and now I am about to do a detailed concept design. There are times that I fear I am losing my creativity, it is said that it dulls as we age, which is why I try to really push the design of my world. My imagination is probably the personal trait I treasure most in myself, reason why all this dampening of the imagination slightly freaks me out. Famous artis Henri Matisse once said that we should look at life with the eyes of a child. Keeping the same level of awe and bewilderment for all the small things, making-up stories to justify the reality you are experiencing, imagining. Losing this, how could we possibly keep on creating original things? Does this mean that the more we grow, the more experiences we have, the more we are inclined to see all things under the lens of our biases? It's a bummer! I am an engineer by trade, so I am used to look at stuff in order to understand it (sometimes fix it). However my passion is drawing and creating stories, long before I realised to have a knack for math and sciences. 
+
+In my imaginative world, I still like to give some physical sense to the magic and alterations of reality, therefore the little engineer is always there creeping to provide an explanation as to why in the heavens there is a living being made of poison and coral-like skin. But at the end of the day, "who cares, it's cool! Swish swoosh!" still is a valide response. 
+
+In summa, I was struggling to find an evocative image for the first large boss, Thanatos. I had some key element in mind that I want:
+- It's composed of a system of giant, coral-like branches that enevelop the whole area and that spits venom AND a detached living being that floats around the branches, looking for nourishment for the reef and to protect it,
+- The being and the reef are connected by two cores, two aspects of the same soul,
+- The dual core will reflect in the symbiotic form of the character, who will have the two cores visible in his body (don't know if stuck somewhere or able to flow within the body,
+- The character will have parts of the body detached from it and held together by the venom, in a form of hectoplasmic link to hold it together (the hands specifically, think of Rayman though the hands are not floating all alone but rather are held by a sliver of fluid).
+
+The only thing that remained from the first design is the coral reef aspect of it. Originally, the boss was supposed to be a giant lizard with a coral structure on its back, open in the middle, with the soul laying within. I still think it looked cool, however it posed problems with regards to the fact that the large boss is supposed to be static, with only some parts  
+
+ 
