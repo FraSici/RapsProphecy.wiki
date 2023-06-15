@@ -289,4 +289,8 @@ The only thing that remained from the first design is the coral reef aspect of i
 
 The main blocking point now is: I am not sure what the look of the warden should be! The first iteration consisted as I said as an elongated "head" with a maw surrounded by tentacles. I doodled a couple more designs and am not yet sure whether I should stick to something vaguely recalling an animal or going more abstract. I almost completed coloring the scenario and the coral reef, once that's settled I will go back to thinking about it or choose among the ones I've done. 
 
+15/06/2023
+
+Design finalised, it's time to pixelate it! 
+
  
