@@ -293,4 +293,14 @@ The main blocking point now is: I am not sure what the look of the warden should
 
 Design finalised, it's time to pixelate it! 
 
+20/06/2023
+
+While the pixelization goes on, I was wondering about how to promote the videogame. PR is not my strong suite so I would rather avoid dealing with it as much as possible. However, at a certain point I should consider it. It seems that in order to at least have a foothold the landscape, I would need to have an Instagram page, a Steam page, a Discord channel, A website, a Twitter account... Am I missing something? 
+Just like this the task appears daunting, so I am considering how to streamline it and reduce to its bare minimum. I think that the priority is the website, as it's where I will 
+
+- Post my progress,
+- Showcase art and concepts,
+- Have the contacts.
+
+On top of those, the idea of having a website always interested me for the simple reason of 
  
