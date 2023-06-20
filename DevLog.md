@@ -302,5 +302,5 @@ Just like this the task appears daunting, so I am considering how to streamline 
 - Showcase art and concepts,
 - Have the contacts.
 
-On top of those, the idea of having a website always interested me for the simple reason of 
+On top of those, the idea of having a website always interested me for giving more visibility to my drawings. 
  
