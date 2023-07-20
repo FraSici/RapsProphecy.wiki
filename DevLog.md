@@ -304,3 +304,20 @@ Just like this the task appears daunting, so I am considering how to streamline 
 
 On top of those, the idea of having a website always interested me for giving more visibility to my drawings. 
  
+20/07/2023
+
+It's been a short while since the last writing. I finished the bulk of the large boss and its arena, already up and running into Unity! The next part will be to code the behaviours of every part.
+The result should be a boss made of multiple parts, that will all attack the player of course. However, without having tried it, I have the feeling that if every separate bit will attack at will, the fight would be a patternless disaster, with the players feeling frustrated for the high degree of difficulty. In order to solve this, I was thinking about creating a sort of "work order" for the parts, so that the main "head" will send the attack pattern from a list and every part will act accordingly. It may be that pattern #1 will demand that 2 parts will attack while the other 2 remain idle, pattern #2 will let all attack one after the other and so forth for all possible combinations.
+
+The boss is made by 5 static parts that shoot and one moving part that will follow and attack the player, so I was also thinking that to add some randomness to the battle, the moving part will move on its own and follow a separate pattern, I just have to see if this kind of hybrid behaviour does not result in too much chaos. 
+Anyway, step by step:
+- Let's program every single attack,
+- Let all parts work independently and see what happens,
+- If too much chaos, let's create a shared behavior.
+
+On a side note, I created the website, even though it's not online yet! So far I just crammed it with my drawings and added some line of text just for fun. When functional, I aim to use it for 3 main functions:
+- Showcase my drawings (who know, maybe I could get some freelance gig as a concept artist)
+- Log and show the progress/advertise my game
+- (in a potential future) show some comics
+
+But before any of this, I have to finish the logo of the website/company, then PizzaVanguard.com will open doors!
