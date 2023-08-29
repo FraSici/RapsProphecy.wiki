@@ -321,3 +321,13 @@ On a side note, I created the website, even though it's not online yet! So far I
 - (in a potential future) show some comics
 
 But before any of this, I have to finish the logo of the website/company, then PizzaVanguard.com will open doors!
+
+29/08/23
+
+Well, the logo is done, the instagram page created, the website needs to be filled with images, seems things are lining up!
+I just came back from my summer vacation, so I am still trying to collect the strength to do anything at all. I started drawing the animations for the first power-up, however it is tough to stay concentrated, progress is slow.
+We could say that this is due to the "slow-life" effect of my hometown, takes time (and will) to shake it back and reset to the city standards, but it will come, hopefully sooner than later.
+While the hands are not keen on drawing, I still think about what would be the quirk of this power-up. It has been received by a sentient coral reef, with its slime spitting anemoni and lovecraftian tentacular guardian. From the beginning I wanted the character to add coral like formations on his body upon transformation, which will completely cover the player when reaching the final form.
+The other key aspect of this transformation is that the hands are now detached from the body, linked to it by the same slime used by the anemoni and the guardian beast. Reminds me of Rayman if it had a fluid keeping the hands afloat.
+The loose hands made me think that in this form the character would prefer keeping his distance from the enemies, using the hardened hands as mid-range projectiles, going as far as the slime could stretch. In this sense the slime acts as chain but also as propulsor, like the engine of a jet-ski. This contributes to the idea of maintaning the distance in the sense that this propulsion perhaps could be used to propel the player, gaining length and speed on the dodge. In my mind I have this idea of the character clawing his hands on the ground as a base to boost forward with the slime push. The only things that is bugging me is how to manage the hands stuck on the ground? They should fling back to the main body, the and the slime can only stretch until a certain limit. 
+Here is an idea: instead of animating the whole body-slime-hand ensemble, for the sprint/dodge, I could instantiate a separate object for the hand in the dodge start position, create a line renderer representing the slime line, connecting hands to body. After a while the hands detach from the ground and fly back to the player. That is so cool! I could also add some mechanic to the clawing and the detachment, perhaps upon departing, the hands leave a spit that hurt the surrounding enemies, or act as decoy, I have to test this thing out!
