@@ -335,3 +335,9 @@ Here is an idea: instead of animating the whole body-slime-hand ensemble, for th
 05/09/2023
 
 The most important animations of the transformed player (idle, moving, attacking) are done, it is time now to animate the super dodge! I am still trying to figure out how to split the animation and have a trail between body and hands, but in the meantime I can at least draw the animations. On a side note I have also found a way to add a collider to a trail renderer. This could open up many possibilities, like the one about having a slime trail that stucks the enemies or damage them or whatever else, so neat!
+
+20/11/2023
+
+So where were we? Since last time I finished the power-up slama jama ("finished" == it works fine for now). I feel like it is time to pick up the pieces and the pace and create the level. The fun part finally has come!
+I had a talk with a couple of friends who try to keep me honest regarding the progress of the game, told them I am about to build the level. Lucky of me that one of them is studying game development, so he gave me a couple of design hints. The most important perhaps, is to understand who I am making this demo for.
+The main goal for now is to be able to actually create a stable build that works and is comprehensive; regardless of the public, I just want to finish it and have something that can be played. When it comes to who I am catering the game for, it is up to debate. My idea is to do something that I would enjoy, which translate in something difficult enough to give me some sense of accomplishment once I manage to clear a particular difficult sequence, after a series of rage quits (Yeah, thanks From Software for all the frustrating and awesome times).
