@@ -342,3 +342,35 @@ So where were we? Since last time I finished the power-up slama jama ("finished"
 I had a talk with a couple of friends who try to keep me honest regarding the progress of the game, told them I am about to build the level. Lucky of me that one of them is studying game development, so he gave me a couple of design hints. The most important perhaps, is to understand who I am making this demo for.
 The main goal for now is to be able to actually create a stable build that works and is comprehensive; regardless of the public, I just want to finish it and have something that can be played. When it comes to who I am catering the game for, it is up to debate. My idea is to do something that I would enjoy, which translate in something difficult enough to give me some sense of accomplishment once I manage to clear a particular difficult sequence, after a series of rage quits (Yeah, thanks From Software for all the frustrating and awesome times).
 I think that making so that there are multiple difficulty levels would prove a tough challenge with my current skills and resources (maybe I will just enable cheat codes to break the game though, eh eh). This demo is not meant to be a tutorial either: There will be some soft platforming and combat phase at the beginning, but I plan to crank up the difficulty right from the start. At first the idea was to let the player see the difficulty increase gradually, but at the end of the day, mine will be a challenging game. Which brings the question: Would I lose a customer segment with this choice? Probably. Since this is not my main source of sustenance for me, I can allow to stay true to my vision. This does not mean that it will be impossible, nor that there will not be "easier" ways to play the game. By design I decided a while back that the transformations will not have equal power: They will all have quirks and disadvantages, but some will be much more powerful than others, so a run with that power should almost be a breeze. But this is further down the road, for now, let's focus on finishing the demo level.
+
+22/11/2023
+
+With the levels starting to take form, an issue quickly arose, how to keep my editor tidy? I adopted recently a new methodology to handle sprites and colliders, simply put they exist separately from one to the other: for every level or room, there will be a macro object containing all of the rendered parts of the scene and another object containing the colliders. I find methodology interesting because it gives more flexibility in terms of colliders, creating less that can be merged together to define the boundaries of the level. 
+A simple example: There is a wall of trees on one side of the level. Originally I would have created a bunch of trees, each with a collider, put them together closed enough to have a practical wall of multiple colliders. With the new approach, I would add all of the sprites under a single game object "TreeWall", and another with one single collider. 
+The drawback: Extra attention is needed when moving around things. This time, if I decide to move a tree in a new place, I have to modify the position of 2 separate game object, the renderer and the collider.
+Despite this hindrance, I like this new way because it make the level layout more readable in the editor. A general level hierarchy would be something like this:
+
+Level XX
+ - Renderers
+  -- Tree_01
+   .
+   .
+  -- Tree_n
+ - Colliders 
+  -- Coll_01
+   .
+   .
+  -- Coll_m
+ - Freeform Props
+  -- Thing_01
+   .
+   .
+  -- Thing_k
+ - Enemies
+  -- Mob_01
+   .
+   .
+  -- Mob_j
+
+
+With m < n (at least usually, I think that if I am dealing with one massive, complex, concave sprite I might need more colliders to handle it).
