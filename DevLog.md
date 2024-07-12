@@ -374,3 +374,11 @@ Level XX
 
 
 With m < n (at least usually, I think that if I am dealing with one massive, complex, concave sprite I might need more colliders to handle it).
+
+12/07/2024
+
+Longest break ever! Only from writing though, I've kept on adding stuff and polishing the demo. How far off from that March self-imposed deadline? A whole lot sadly. What happened in the meantime:
+- I made the UI: It has a main pause menu, containing the usual buttons, then there are the pages concerning the notes. It works ok!
+- I laid the groundwork for the gambit system: Now the player will use the mana to perform actions, but as soon as he finishes the mana, the energy will be taken from the health. While taking from the health, the player enters in a danger state in which his abilities are enhanced at the cost of life energy, it works as a charm!
+
+
