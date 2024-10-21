@@ -408,4 +408,29 @@ Three is the perfect number, so when I met with another friend of mine, I explai
 
 In the meantime, I am not being idle doing nothing of course! I am still hell bent on at least getting through a playtest with a couple of friends, to see what works and what doesn't, and especially if they like the ideas or not! Two of the main components of the game are fighting and platforming, but as you understand by now, the latter is giving me some serious headaches. Which is why I decided to restrict the alpha to a smaller portion of the demo. For now, I will focus on making the combat system nice, crisp and fun. Even more, I will focus on just one type of power, instead of allowing for the second power-up. If I can get to model this one thing to perfection it will be already the best step forward, so let's get on with it!
 
+21/10/2024
 
+Decisions decisions! Christmas time is getting damn close and another year has passed without any demo on my name! The idea of hiring a freelance to turbo-push my project is on hold for now (gotta save any cent I have to buy a damn apartment!). My dev friend told me that instead of stretching myself thin on the features, it would be better to focus on the very core of the game, in order to at least nail that part. Once the essence of the game is done, the rest can follow. My game is a top-down action platformer, with an emphasis on the action. The most important thing is then having a rewarding and funny combat system. Personally, a key part of an engaging combat system is having flashy combos. I am talking Devil May Cry, Ninja Gaiden, more Devil May Cry. Of course I will not illude myself into thinking that I would achieve anything close at my first try, but I prefer to set the bar high and fall flat. The asset I use for the top down part includes a handler for combo attacks, however it doesn't suit my needs very much. I guess this is the issue with having a tool intended to "fit all needs". Technically it does, but sometimes it feels as if I am cutting food with a spoon: If I force it, I can actually cut the food, but it is not practical. 
+All this to say that, the main thing I have been doing right now has been rebuilding how the attacks are handled in my project.
+The starting point to do so was first to think about what I did not like about the current combo system, that is:
+- There are two scripts when it comes to attacking, one granting the 'ability' to wield a weapon and one describing the actual weapon;
+- The weapon is by default considered as a separate game object nested within the character game object, with its own animator and animations;
+- A combo is produced by having several weapon scripts attached to a game object, one for each attack, with an additional script that allows iterating through the attacks one by one;
+- The timing of animation events (e.g. enabling the hit boxes, moving the player, playing feedbacks) is time based and not frame based: This poses problems with Unity, as (to my understanding so far) the animation window does not provide infos as to how frame and time relate. I can get this info via script, but it is more complexity on top of the combo system;
+- Even if my character do have weapons, their animations are part of the whole character, so I do not want two animators (must be said that the asset still can affect the character's animator, but feels like it's not how it was intended to work).
+What I have in mind is instead that:
+- There will still be two scripts, one describing the logic of the combo, the other handling animation events;
+- In the first, I have a list made of attack data, providing info about the parameters of each attack of a combo;
+- In the second, I have a list of functions that need to be activated in specific frames of an attack animation;
+- The first will look at the second to see if the combo can be pushed forward or if it needs to be reset;
+- Each animation is set up with the functions required by the combo system.
+This method relies heavily on the proper implementation of the functions in the different animations, but I find it more readable and after some debugging, I managed to have it running. The current result is super nice actually!
+I only have tested one combo on one prefab for now, but I am planning to extend this method to the remainder of the characters and enemies in my project. The remaining items in the combo to-do list are:
+- Adding a cancel mechanism, in order to exit an attack (if possible) and perform another action (e.g. dodging);
+- Adding a charged attack mechanism;
+- Adding a ranged attack mechanism;
+- Implementing an FX handler; 
+- Implementing all of the above for the enemies!
+
+Honestly, this summer I was in a bit of a slump, game dev-wise, with the main reason being not having the attacks as cool as I intend them to be (and, of course, the f*****g platforming!). When I was looking at the combo system of the asset, I felt overwhelmed by the complexity of it. It was really robust and fool proof, so making one from scratch with that same level seemed out of reach. Case in point, my system is far from being that complex but also far from being that robust I fear. I wonder how long did the creator of the asset take in order to implement their system... 
+Despite all this, my system works so far, let's see if it manages to conquer all the requirements!
