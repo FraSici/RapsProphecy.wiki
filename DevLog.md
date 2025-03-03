@@ -456,3 +456,14 @@ I am not just thinking about that stuff of course, and it is no excuse for procr
 The optimisation indeed consisted in separating the level in multiple areas, overlapped by a huge collider. The objects contained in the area are activated or deactivated according to whether the player is entering or exiting said collider. This is a relatively quick a simple fix to reduce computation efforts. Coupled with the deletion of useless colliders, the framerate is now perfect and the game runs smoothly. It raised the question though: How come that a pixel-art game, with just a rather small level, was so demanding that it made the framerate drops to such abysmal values? I wonder how games with next-gen graphics, that have to take into account a gargantuan amount of special effects, complex 3D meshes and whatnot, could manage to maintain a decent framerate?
 
 With the optimisation done, the combat system properly done, very few things are missing. We are getting really close to a functioning prototype!
+
+03/03/2025
+
+Dividing the level in compartments that can be deactivated was a piece of cake and the game now runs smoothly in the editor! It really is a matter of polishing the level, adding funny stuff here and there and making it look as beautiful as possible.
+The big problem then: When to stop? For sure the main missing thing right now are sounds, with 80% of the elements of the game relinquished to an existential plane devoid of auditory inputs. I think that this will be the next most thing to seriously tackle. Is the alpha ready then? But wait! Some enemies are still using the placeholder death animation from a while ago! That needs fixing: Even though it is not essential for the game mechanics, the players will encounter a bunch of those enemies, they need to have a proper animation in order not to break immersion!
+Ok perfect, these two animations and we are A-Okay! Mmh, actually, the ground details are still a bit flat! An easy fix could be to duplicate the texture sprite, use a darker color with respect to the main texture color (dark green for a grass field for instance) and place it beneath the texture, shifted a bit downward, so that in the lower side of the sprite now the shaded part shows up!
+And what about desaturating everything except for the player and the interactive elements, so that anything that the player can toy with will pop out and be clear!
+
+I think that I could go on eternally fixing stuff and never be satisfied. 
+
+Caring for stuff is exhausting! At this point I really have to force myself to stop as soon as possible in order to have people actually try the game!
